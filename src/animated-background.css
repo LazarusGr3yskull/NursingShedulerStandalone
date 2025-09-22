@@ -1,0 +1,62 @@
+/* SEHR SICHTBARER Test-Effekt für animierten Hintergrund */
+
+.animated-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+  background: linear-gradient(45deg, #ff0000, #00ff00, #0000ff, #ffff00, #ff00ff, #00ffff);
+  background-size: 400% 400%;
+  animation: testAnimation 2s ease-in-out infinite;
+}
+
+@keyframes testAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Einfacher, sehr sichtbarer Test-Effekt */
+.animated-background::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+  animation: pulseAnimation 1s ease-in-out infinite alternate;
+}
+
+@keyframes pulseAnimation {
+  0% { 
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% { 
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+/* Reduzierte Bewegung für Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .animated-background::before,
+  .animated-background::after {
+    animation: none;
+  }
+  
+  .noise-overlay {
+    animation: none;
+  }
+}
+
+/* Performance-Optimierung */
+.animated-background {
+  will-change: transform;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}

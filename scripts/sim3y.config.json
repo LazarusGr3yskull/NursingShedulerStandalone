@@ -1,0 +1,13 @@
+{
+  "seed": 12345,
+  "months": 36,
+  "demandGrowthPerYearPct": 6,
+  "seasonality": [1.00,0.98,0.99,1.02,1.05,1.08,1.06,1.04,1.03,1.01,0.99,0.98],
+  "shockWeeksPerYear": 4,
+  "shockIntensityPct": 18,
+  "sickRateWeeklyPct": 2.5,
+  "turnoverAnnualPct": 12,
+  "recertProbQuarterlyPct": 70,
+  "hiringPlanPerQuarter": [1,0,1,0],
+  "nightLimitDefault": 2
+}

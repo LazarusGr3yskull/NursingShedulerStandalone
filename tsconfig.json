@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+      "target": "ES2020",
+      "module": "CommonJS",
+      "jsx": "react-jsx",
+      "moduleResolution": "node",
+      "strict": true,
+      "esModuleInterop": true,
+      "allowSyntheticDefaultImports": true,
+      "baseUrl": ".",
+      "paths": { "@/*": ["src/*"] }
+    },
+    "include": ["src/**/*.ts", "src/**/*.tsx"],
+    "exclude": ["scripts/**/*", "node_modules/**/*"]
+  }
+  

@@ -1,0 +1,66 @@
+/**
+ * QuantumField Fallback CSS - No WebGL required
+ * Subtle purple gradient animations with reduced motion support
+ */
+
+.qf-fallback::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  
+  background:
+    radial-gradient(900px 600px at 60% 40%, rgba(255,255,255,.05), transparent 60%),
+    linear-gradient(120deg, #5b0c9a, var(--qf-primary), var(--qf-accent), var(--qf-secondary));
+  background-size: 200% 200%, 200% 200%;
+  
+  animation: 
+    qf-pan 56s linear infinite,
+    qf-twinkle 16s ease-in-out infinite;
+  
+  filter: saturate(1.04) brightness(1.02);
+}
+
+@keyframes qf-pan {
+  0% { background-position: 0% 50%, 0% 50%; }
+  50% { background-position: 100% 50%, 100% 50%; }
+  100% { background-position: 0% 50%, 0% 50%; }
+}
+
+@keyframes qf-twinkle {
+  0%, 100% { 
+    opacity: .985; 
+    filter: hue-rotate(-1deg) saturate(1.03) brightness(1.02); 
+  }
+  50% { 
+    opacity: .998; 
+    filter: hue-rotate(1deg) saturate(1.05) brightness(1.03); 
+  }
+}
+
+/* Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .qf-fallback::before { 
+    animation: none; 
+    filter: none; 
+    opacity: 1; 
+  }
+}
+
+/* QuantumField WebGL Canvas */
+.quantum-field-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 1;
+}
+
+/* Performance optimization for low-end devices */
+@media (max-width: 768px) {
+  .qf-fallback::before {
+    background-size: 150% 150%, 150% 150%;
+    animation-duration: 40s, 12s;
+  }
+}

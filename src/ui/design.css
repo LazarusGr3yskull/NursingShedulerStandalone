@@ -1,0 +1,26 @@
+/**
+ * Design tokens for QuantumField background system
+ * Purple palette with subtle quantum field aesthetics
+ */
+:root {
+  /* QuantumField Color Palette */
+  --qf-primary: #6a0dad;   /* Deep purple */
+  --qf-accent: #8E2DE2;    /* Brighter purple */
+  --qf-secondary: #b19cd9; /* Lavender */
+  
+  /* QuantumField Opacity Levels */
+  --qf-opacity-subtle: 0.25;
+  --qf-opacity-normal: 0.35;
+  --qf-opacity-strong: 0.5;
+  
+  /* QuantumField Animation Speeds */
+  --qf-speed-slow: 0.2;
+  --qf-speed-normal: 0.3;
+  --qf-speed-fast: 0.5;
+  
+  /* QuantumField Intensity Levels */
+  --qf-intensity-minimal: 0.15;
+  --qf-intensity-subtle: 0.25;
+  --qf-intensity-normal: 0.35;
+  --qf-intensity-strong: 0.5;
+}

@@ -1,0 +1,35 @@
+{
+  "timezone": "Europe/Berlin",
+  "minRestHours": 12,
+  "maxConsecutiveDays": 7,
+  "shiftTimes": {
+    "Früh": { "start": "06:00", "end": "14:00" },
+    "Spät": { "start": "14:00", "end": "22:00" },
+    "Nacht": { "start": "22:00", "end": "08:00+1" }
+  },
+  "shiftLengths": {
+    "Früh": 8,
+    "Spät": 8,
+    "Nacht": 10
+  },
+  "breakMinutes": {
+    "Früh": 30,
+    "Spät": 30,
+    "Nacht": 60
+  },
+  "roles": ["PFK", "PHK", "PDL", "stPDL", "BrüK", "HW"],
+  "units": ["Tour", "Office", "Haushalt"],
+  "priorities": ["normal", "high", "low"],
+  "certificates": ["BLS", "ACLS"],
+  "defaultDemand": {
+    "pfkFD": { "weekday": 2, "weekend": 1 },
+    "phkFD": { "weekday": 3, "weekend": 2 },
+    "phkSD": { "weekday": 2, "weekend": 2 },
+    "hwFD": { "weekday": 2, "weekend": 0 },
+    "office": {
+      "pdl": 1,
+      "stpdl": 1,
+      "brük": 2
+    }
+  }
+}

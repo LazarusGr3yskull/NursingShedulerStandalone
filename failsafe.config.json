@@ -1,0 +1,30 @@
+{
+  "protectedPaths": [
+    "src/engine/**",
+    "src/store/db.ts",
+    "electron/**"
+  ],
+  "allowedPaths": [
+    "src/ui/**",
+    "src/app/**",
+    "src/pages/**",
+    "src/lib/**",
+    "scripts/**",
+    "docs/**"
+  ],
+  "requireFeatureFlagFor": [
+    "src/engine/**",
+    "src/store/**"
+  ],
+  "schemaVersionFile": "src/store/schemaVersion.ts",
+  "tests": {
+    "smoke": "ts-node --transpile-only scripts/qa-smoke.ts",
+    "planner": "ts-node --transpile-only scripts/qa-planner.ts",
+    "e2e": "ts-node --transpile-only scripts/qa-e2e.ts"
+  },
+  "maxChangedFiles": 20,
+  "maxDiffLines": 500,
+  "backupDir": "backups",
+  "patchesDir": "patches",
+  "migrationsDir": "src/store/migrations"
+}

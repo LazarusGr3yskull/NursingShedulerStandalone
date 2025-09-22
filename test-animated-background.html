@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Animated Background</title>
+    <style>
+        body { margin: 0; padding: 0; }
+        .test-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background: #000;
+        }
+        .test-content {
+            position: relative;
+            z-index: 10;
+            color: white;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+    <link rel="stylesheet" href="../src/animated-background.css">
+</head>
+<body>
+    <div class="test-container">
+        <div class="animated-background"></div>
+        <div class="test-content">
+            <h1>🎨 Test: Animierter Hintergrund</h1>
+            <p>Falls du einen bunten, animierten Hintergrund siehst, funktioniert es!</p>
+            <p>Falls nicht, gibt es ein Problem mit dem CSS-Loading.</p>
+        </div>
+    </div>
+</body>
+</html>

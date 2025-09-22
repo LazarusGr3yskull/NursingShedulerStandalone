@@ -1,0 +1,67 @@
+{
+  "name": "pflege-kopilot-standalone",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k -n VITE,ELECTRON -c cyan,green \"vite --port 5173\" \"wait-on tcp:5173 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 npx electron .\"",
+    "build:renderer": "vite build",
+    "build:electron": "tsc -p electron/tsconfig.json",
+    "build": "npm run build:renderer && npm run build:electron",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder",
+    "doctor": "node scripts/doctor.mjs",
+    "reset": "powershell -ExecutionPolicy Bypass -File scripts/reset.ps1",
+    "vite": "vite",
+    "qa:unit": "ts-node --transpile-only scripts/qa-unit.ts",
+    "qa:smoke": "ts-node --transpile-only scripts/qa-smoke.ts",
+    "qa:planner": "ts-node --transpile-only scripts/qa-planner.ts",
+    "qa:e2e": "ts-node --transpile-only scripts/qa-e2e.ts",
+    "qa:all": "npm run qa:unit && npm run qa:smoke && npm run qa:planner && npm run qa:e2e",
+    "logs:coverage": "ts-node --transpile-only scripts/log-coverage.ts",
+    "debug:loop": "ts-node --transpile-only scripts/debug-loop.ts",
+    "restore:background": "node scripts/restore-background.js",
+    "test:background": "node scripts/test-animated-background.js",
+    "debug:css": "node scripts/debug-css-loading.js",
+    "test:visual": "node scripts/test-simple-visual.js",
+    "sim:3y": "node scripts/sim-3y-eldebna.js",
+    "restore:failsafe": "node scripts/restore-failsafe.js",
+    "audit:logic": "node scripts/logic-audit-simple.js",
+    "audit:sim3y": "node scripts/sim-3y-simple.js",
+    "guard:init": "ts-node --transpile-only scripts/guard-snapshot.ts",
+    "guard:snapshot": "ts-node --transpile-only scripts/guard-snapshot.ts",
+    "guard:make-patch": "ts-node --transpile-only scripts/make-patch.ts",
+    "guard:check": "ts-node --transpile-only scripts/guard-check.ts",
+    "guard:apply": "ts-node --transpile-only scripts/guard-apply.ts",
+    "guard:restore": "ts-node --transpile-only scripts/guard-restore.ts",
+    "guard:change": "npm run guard:make-patch && npm run guard:check && npm run guard:apply"
+  },
+  "dependencies": {
+    "electron": "^28.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "concurrently": "^8.2.0",
+    "cross-env": "^7.0.3",
+    "electron-builder": "^24.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0",
+    "vite": "^4.4.0",
+    "wait-on": "^7.0.0"
+  },
+  "build": {
+    "appId": "com.lazarusengine.pflegekopilot",
+    "files": [
+      "electron/**/*",
+      "dist-renderer/**/*",
+      "!node_modules/.cache"
+    ],
+    "directories": {
+      "output": "release"
+    }
+  }
+}
