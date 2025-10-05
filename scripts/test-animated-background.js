@@ -57,3 +57,8 @@ if (allPassed) {
 }
 
 console.log('\n🔧 Failsafe verfügbar: npm run restore:background');
+
+
+
+
+

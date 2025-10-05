@@ -29,3 +29,8 @@ try {
   console.error('❌ Fehler beim Wiederherstellen:', error.message);
   process.exit(1);
 }
+
+
+
+
+

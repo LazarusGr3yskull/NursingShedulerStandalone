@@ -7,7 +7,7 @@
     "dev": "concurrently -k -n VITE,ELECTRON -c cyan,green \"vite --port 5173\" \"wait-on tcp:5173 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 npx electron .\"",
     "build:renderer": "vite build",
     "build:electron": "tsc -p electron/tsconfig.json",
-    "build": "npm run build:renderer && npm run build:electron",
+    "build": "npm run build:renderer",
     "pack": "electron-builder --dir",
     "dist": "electron-builder",
     "doctor": "node scripts/doctor.mjs",
@@ -17,7 +17,10 @@
     "qa:smoke": "ts-node --transpile-only scripts/qa-smoke.ts",
     "qa:planner": "ts-node --transpile-only scripts/qa-planner.ts",
     "qa:e2e": "ts-node --transpile-only scripts/qa-e2e.ts",
-    "qa:all": "npm run qa:unit && npm run qa:smoke && npm run qa:planner && npm run qa:e2e",
+    "qa:rota-edit": "ts-node --transpile-only scripts/qa-rota-edit.ts",
+    "qa:month-20leave": "ts-node --transpile-only scripts/qa-month-20leave.ts",
+    "qa:all": "npm run qa:unit && npm run qa:smoke && npm run qa:planner && npm run qa:e2e && npm run qa:rota-edit && npm run qa:month-20leave",
+    "seed:eldebna": "ts-node --transpile-only scripts/seed-eldebna.ts && ts-node --transpile-only scripts/seed-leave.ts",
     "logs:coverage": "ts-node --transpile-only scripts/log-coverage.ts",
     "debug:loop": "ts-node --transpile-only scripts/debug-loop.ts",
     "restore:background": "node scripts/restore-background.js",
@@ -37,7 +40,9 @@
     "guard:change": "npm run guard:make-patch && npm run guard:check && npm run guard:apply"
   },
   "dependencies": {
-    "electron": "^28.0.0"
+    "@types/uuid": "^10.0.0",
+    "electron": "^28.0.0",
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.0",

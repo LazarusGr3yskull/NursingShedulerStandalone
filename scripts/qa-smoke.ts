@@ -198,7 +198,7 @@ function testRuleCompliance(): void {
       if (demandRow) {
         const isOffice = demandRow.unit_name.toLowerCase() === 'office';
         const isEmergency = demandRow.notes.toLowerCase().includes('emergency');
-        assert(isOffice || isEmergency, `PDL office only rule: ${email} assigned to ${demandRow.unit_name}`);
+        assert(isOffice || isEmergency, `PDL office only rule: ${row.nurse_email} assigned to ${demandRow.unit_name}`);
       }
     }
   });

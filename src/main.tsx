@@ -5,3 +5,4 @@ import "./ui/design.css";
 import "./ui/quantum.css";
 
 createRoot(document.getElementById("root")!).render(<App />);
+

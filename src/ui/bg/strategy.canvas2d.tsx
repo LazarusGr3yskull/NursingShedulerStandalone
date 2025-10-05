@@ -199,3 +199,7 @@ export function Canvas2DField({ intensity = 0.35, speed = 0.3, opacity = 1.0 }: 
     />
   );
 }
+
+
+
+

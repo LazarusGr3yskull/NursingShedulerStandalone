@@ -39,6 +39,14 @@ export interface DemandRow {
   notes: string;
 }
 
+export interface AssignmentMeta {
+  id: string;                 // stable uuid
+  source: 'auto' | 'manual' | 'swap';
+  createdAt: string;          // ISO
+  updatedAt?: string;         // ISO
+  audit?: string;             // z.B. Grund/Kommentar
+}
+
 export interface RotaRow {
   date: string; // ISO date
   shift: 'Früh' | 'Spät' | 'Nacht';
@@ -49,6 +57,7 @@ export interface RotaRow {
   pref_match: boolean;
   hours: number;
   comment: string;
+  meta?: AssignmentMeta;      // Optional metadata for tracking
 }
 
 export interface ReportRow {
@@ -79,6 +88,8 @@ export interface MonthResult {
   open: number;
   weeks: WeekResult[];
 }
+
+
 
 
 

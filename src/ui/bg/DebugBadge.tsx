@@ -64,3 +64,7 @@ export function DebugBadge({ strategy, fps, reason, errors = [] }: DebugBadgePro
     </div>
   );
 }
+
+
+
+

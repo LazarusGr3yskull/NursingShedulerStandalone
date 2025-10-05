@@ -1,6 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import { Nurse, DemandRow, WeekResult, RotaRow } from '../engine/types';
-import { dryRunAssign, commitAssign, DryRunResult, AssignContext } from '../engine/assign';
+import { 
+  dryRunAssign, 
+  commitAssign, 
+  commitRemove, 
+  dryRunSwap, 
+  commitSwap, 
+  undo, 
+  redo, 
+  DryRunResult, 
+  AssignContext 
+} from '../engine/assign';
 import { mondaysCoveringMonth, nextMonth, isoWeek, pad2 } from '../engine/dateFns';
 import { assignLogger, rotaLogger, debugLogger, uiLogger } from '../lib/logger';
 
@@ -18,6 +28,11 @@ export default function RotaPage({ nurses, demand, lastRota, setLastRota }: Rota
   const [selectedSlot, setSelectedSlot] = useState<{ demand: DemandRow; slot: number } | null>(null);
   const [selectedNurse, setSelectedNurse] = useState<string>('');
   const [dryRunResult, setDryRunResult] = useState<DryRunResult | null>(null);
+  
+  // Swap functionality
+  const [swapMode, setSwapMode] = useState(false);
+  const [selectedForSwap, setSelectedForSwap] = useState<string | null>(null);
+  const [swapDryRunResult, setSwapDryRunResult] = useState<{ ok: boolean; reasons: any[] } | null>(null);
 
   useEffect(() => {
     const mondays = mondaysCoveringMonth(selectedMonth.year, selectedMonth.month);
@@ -109,6 +124,18 @@ export default function RotaPage({ nurses, demand, lastRota, setLastRota }: Rota
   const handleAssignClick = (demand: DemandRow, slot: number) => {
     debugLogger.functionCall('handleAssignClick', [demand, slot]);
     uiLogger.buttonClick('assign', { demand, slot });
+    
+    // Prüfe, ob bereits genug Personen zugewiesen sind
+    const weekData = getWeekData();
+    if (weekData) {
+      const assignedForThisDemand = weekData.rota.filter(r => 
+        r.date === demand.date && r.shift === demand.shift
+      );
+      if (assignedForThisDemand.length >= demand.needed) {
+        alert('Diese Schicht ist bereits vollständig besetzt!');
+        return;
+      }
+    }
     
     setSelectedSlot({ demand, slot });
     setSelectedNurse('');
@@ -203,12 +230,134 @@ export default function RotaPage({ nurses, demand, lastRota, setLastRota }: Rota
     debugLogger.functionReturn('handleCommitAssign', 'success');
   };
 
+  const handleRemoveAssignment = (assignmentId: string) => {
+    debugLogger.functionCall('handleRemoveAssignment', [assignmentId]);
+    uiLogger.buttonClick('removeAssignment', { assignmentId });
+    
+    if (!window.confirm('Zuweisung wirklich entfernen?')) {
+      debugLogger.functionReturn('handleRemoveAssignment', 'cancelled');
+      return;
+    }
+    
+    const context = getAssignContext();
+    const weekRota = lastRota[selectedWeek] || { assigned: 0, open: 0, rota: [], report: [] };
+    const newRota = [...weekRota.rota];
+    
+    const result = commitRemove(assignmentId, context, newRota);
+    
+    if (result.success) {
+      const updatedRota = {
+        ...weekRota,
+        assigned: newRota.length,
+        rota: newRota
+      };
+      
+      setLastRota({
+        ...lastRota,
+        [selectedWeek]: updatedRota
+      });
+      
+      debugLogger.functionReturn('handleRemoveAssignment', 'success');
+    } else {
+      alert(`Fehler beim Entfernen: ${result.message}`);
+      debugLogger.functionReturn('handleRemoveAssignment', 'failed');
+    }
+  };
+
+  const handleSwapClick = (assignmentId: string) => {
+    debugLogger.functionCall('handleSwapClick', [assignmentId]);
+    uiLogger.buttonClick('swapClick', { assignmentId });
+    
+    if (!swapMode) {
+      setSwapMode(true);
+      setSelectedForSwap(assignmentId);
+      setSwapDryRunResult(null);
+      debugLogger.functionReturn('handleSwapClick', 'swap mode enabled');
+    } else if (selectedForSwap === assignmentId) {
+      setSwapMode(false);
+      setSelectedForSwap(null);
+      setSwapDryRunResult(null);
+      debugLogger.functionReturn('handleSwapClick', 'swap mode disabled');
+    } else {
+      // Try swap
+      const context = getAssignContext();
+      const weekRota = lastRota[selectedWeek] || { assigned: 0, open: 0, rota: [], report: [] };
+      
+      const dryRun = dryRunSwap(selectedForSwap!, assignmentId, context, weekRota.rota);
+      setSwapDryRunResult(dryRun);
+      
+      if (dryRun.ok) {
+        if (window.confirm('Tausch bestätigen?')) {
+          const swapResult = commitSwap(selectedForSwap!, assignmentId, context, weekRota.rota);
+          
+          if (swapResult.success) {
+            const updatedRota = {
+              ...weekRota,
+              rota: weekRota.rota
+            };
+            
+            setLastRota({
+              ...lastRota,
+              [selectedWeek]: updatedRota
+            });
+            
+            setSwapMode(false);
+            setSelectedForSwap(null);
+            setSwapDryRunResult(null);
+            debugLogger.functionReturn('handleSwapClick', 'swap success');
+          } else {
+            alert(`Fehler beim Tauschen: ${swapResult.message}`);
+            debugLogger.functionReturn('handleSwapClick', 'swap failed');
+          }
+        }
+      } else {
+        debugLogger.functionReturn('handleSwapClick', 'swap dry run failed');
+      }
+    }
+  };
+
+  const handleUndo = () => {
+    debugLogger.functionCall('handleUndo', []);
+    uiLogger.buttonClick('undo', {});
+    
+    const operation = undo();
+    if (operation) {
+      // TODO: Implement undo logic based on operation type
+      debugLogger.functionReturn('handleUndo', 'success');
+    } else {
+      debugLogger.functionReturn('handleUndo', 'no operations');
+    }
+  };
+
+  const handleRedo = () => {
+    debugLogger.functionCall('handleRedo', []);
+    uiLogger.buttonClick('redo', {});
+    
+    const operation = redo();
+    if (operation) {
+      // TODO: Implement redo logic based on operation type
+      debugLogger.functionReturn('handleRedo', 'success');
+    } else {
+      debugLogger.functionReturn('handleRedo', 'no operations');
+    }
+  };
+
   const getCoverageStats = () => {
     const weekData = getWeekData();
     if (!weekData) return { totalNeeded: 0, totalAssigned: 0, coverage: 0 };
     
     const totalNeeded = weekData.demand.reduce((sum, d) => sum + d.needed, 0);
-    const totalAssigned = weekData.rota.length;
+    
+    // Zähle tatsächlich zugewiesene Slots pro Demand (max. benötigte Anzahl)
+    let totalAssigned = 0;
+    weekData.demand.forEach(demandRow => {
+      const assignedForThisDemand = weekData.rota.filter(r => 
+        r.date === demandRow.date && r.shift === demandRow.shift
+      );
+      // Zähle nur bis zur benötigten Anzahl, um Überbesetzungen nicht zu berücksichtigen
+      totalAssigned += Math.min(assignedForThisDemand.length, demandRow.needed);
+    });
+    
     const coverage = totalNeeded > 0 ? Math.round((totalAssigned / totalNeeded) * 100) : 0;
     
     return { totalNeeded, totalAssigned, coverage };
@@ -238,6 +387,38 @@ export default function RotaPage({ nurses, demand, lastRota, setLastRota }: Rota
             📅 Dienstplan (Rota)
           </h2>
           <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+            <button
+              onClick={handleUndo}
+              style={{
+                background: 'rgba(255,255,255,0.1)',
+                border: '1px solid rgba(255,255,255,0.3)',
+                color: '#fff',
+                padding: '8px 12px',
+                borderRadius: '8px',
+                cursor: 'pointer',
+                fontSize: '14px',
+                fontWeight: '500'
+              }}
+              title="Rückgängig"
+            >
+              ↶ Undo
+            </button>
+            <button
+              onClick={handleRedo}
+              style={{
+                background: 'rgba(255,255,255,0.1)',
+                border: '1px solid rgba(255,255,255,0.3)',
+                color: '#fff',
+                padding: '8px 12px',
+                borderRadius: '8px',
+                cursor: 'pointer',
+                fontSize: '14px',
+                fontWeight: '500'
+              }}
+              title="Wiederholen"
+            >
+              ↷ Redo
+            </button>
             <select
               value={`${selectedMonth.year}-${selectedMonth.month + 1}`}
               onChange={(e) => {
@@ -435,6 +616,19 @@ export default function RotaPage({ nurses, demand, lastRota, setLastRota }: Rota
                           + Zuweisen
                         </button>
                       )}
+                      {assignedForThisDemand.length > demandRow.needed && (
+                        <div style={{
+                          background: 'rgba(245,158,11,0.2)',
+                          border: '1px solid rgba(245,158,11,0.3)',
+                          color: '#f59e0b',
+                          padding: '4px 8px',
+                          borderRadius: '8px',
+                          fontSize: '12px',
+                          fontWeight: '500'
+                        }}>
+                          ⚠️ Überbesetzt
+                        </div>
+                      )}
                     </div>
                   </div>
 
@@ -446,14 +640,62 @@ export default function RotaPage({ nurses, demand, lastRota, setLastRota }: Rota
                   }}>
                     {assignedForThisDemand.map((rotaRow, index) => (
                       <div key={index} style={{
-                        background: 'rgba(255,255,255,0.1)',
+                        background: swapMode && selectedForSwap === rotaRow.meta?.id ? 
+                          'rgba(59,130,246,0.2)' : 
+                          'rgba(255,255,255,0.1)',
+                        border: swapMode && selectedForSwap === rotaRow.meta?.id ? 
+                          '2px solid rgba(59,130,246,0.5)' : 
+                          '1px solid rgba(255,255,255,0.1)',
                         padding: '8px 12px',
                         borderRadius: '8px',
-                        fontSize: '14px'
+                        fontSize: '14px',
+                        position: 'relative'
                       }}>
                         <div style={{ fontWeight: '500' }}>{rotaRow.nurse_name}</div>
                         <div style={{ fontSize: '12px', opacity: 0.8 }}>
                           {rotaRow.hours}h | {rotaRow.pref_match ? '✓' : '✗'} Präf
+                        </div>
+                        <div style={{
+                          position: 'absolute',
+                          top: '4px',
+                          right: '4px',
+                          display: 'flex',
+                          gap: '4px'
+                        }}>
+                          <button
+                            onClick={() => handleRemoveAssignment(rotaRow.meta?.id || '')}
+                            style={{
+                              background: 'rgba(239,68,68,0.2)',
+                              border: '1px solid rgba(239,68,68,0.3)',
+                              color: '#ef4444',
+                              padding: '2px 6px',
+                              borderRadius: '4px',
+                              cursor: 'pointer',
+                              fontSize: '10px',
+                              fontWeight: '500'
+                            }}
+                            title="Entfernen"
+                          >
+                            🗑️
+                          </button>
+                          <button
+                            onClick={() => handleSwapClick(rotaRow.meta?.id || '')}
+                            style={{
+                              background: swapMode && selectedForSwap === rotaRow.meta?.id ? 
+                                'rgba(59,130,246,0.3)' : 
+                                'rgba(59,130,246,0.2)',
+                              border: '1px solid rgba(59,130,246,0.3)',
+                              color: '#3b82f6',
+                              padding: '2px 6px',
+                              borderRadius: '4px',
+                              cursor: 'pointer',
+                              fontSize: '10px',
+                              fontWeight: '500'
+                            }}
+                            title="Tauschen"
+                          >
+                            ⇆
+                          </button>
                         </div>
                       </div>
                     ))}
@@ -610,6 +852,87 @@ export default function RotaPage({ nurses, demand, lastRota, setLastRota }: Rota
                   Zuweisen
                 </button>
               )}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Swap Dry Run Dialog */}
+      {swapDryRunResult && (
+        <div style={{
+          position: 'fixed',
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          background: 'rgba(0,0,0,0.8)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          zIndex: 1000
+        }}>
+          <div style={{
+            background: 'rgba(255,255,255,0.1)',
+            borderRadius: '16px',
+            padding: '24px',
+            maxWidth: '500px',
+            width: '90%',
+            backdropFilter: 'blur(10px)',
+            border: '1px solid rgba(255,255,255,0.2)'
+          }}>
+            <h3 style={{ margin: '0 0 16px 0', fontSize: '18px', fontWeight: '600' }}>
+              Tausch-Prüfung
+            </h3>
+            
+            <div style={{
+              background: swapDryRunResult.ok ? 'rgba(34,197,94,0.1)' : 'rgba(239,68,68,0.1)',
+              border: swapDryRunResult.ok ? '1px solid rgba(34,197,94,0.3)' : '1px solid rgba(239,68,68,0.3)',
+              borderRadius: '8px',
+              padding: '12px',
+              marginBottom: '16px'
+            }}>
+              {swapDryRunResult.ok ? (
+                <div style={{ color: '#22c55e', fontSize: '14px' }}>
+                  ✅ Tausch möglich - Regeln erfüllt
+                </div>
+              ) : (
+                <div style={{ color: '#ef4444', fontSize: '14px' }}>
+                  ❌ Tausch nicht möglich:
+                  <ul style={{ margin: '8px 0 0 0', paddingLeft: '20px', fontSize: '12px' }}>
+                    {swapDryRunResult.reasons.map((reason: any, index: number) => (
+                      <li key={index}>
+                        {reason.reason}
+                        {reason.details && <div style={{ opacity: 0.8 }}>{reason.details}</div>}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+
+            <div style={{
+              display: 'flex',
+              gap: '12px',
+              justifyContent: 'flex-end'
+            }}>
+              <button
+                onClick={() => {
+                  setSwapDryRunResult(null);
+                  setSwapMode(false);
+                  setSelectedForSwap(null);
+                }}
+                style={{
+                  background: 'rgba(255,255,255,0.1)',
+                  border: '1px solid rgba(255,255,255,0.3)',
+                  color: '#fff',
+                  padding: '8px 16px',
+                  borderRadius: '8px',
+                  cursor: 'pointer',
+                  fontSize: '14px'
+                }}
+              >
+                Schließen
+              </button>
             </div>
           </div>
         </div>

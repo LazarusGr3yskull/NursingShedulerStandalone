@@ -1,11 +1,12 @@
 // Manuelle Zuweisung für Pflege-Kopilot Engine
 // Dry-Run und Commit-Funktionen für manuelle Schichtzuweisungen
 
-import { Nurse, DemandRow, RotaRow } from './types';
+import { Nurse, DemandRow, RotaRow, AssignmentMeta } from './types';
 import { checkAllRules, getReasonForOpenSlot } from './rules';
-import { parseDateTime, hoursBetween, isNextDay, consecutiveIfAdded, coversWindow } from './dateFns';
+import { parseDateTime, hoursBetween, isNextDay } from './dateFns';
 import { SHIFT_LENGTHS } from './constants';
 import { debugLogger } from '../lib/logger';
+import { v4 as uuidv4 } from 'uuid';
 
 export interface RuleFail {
   rule: string;
@@ -237,8 +238,8 @@ export function commitAssign(
   demandSlot: DemandRow,
   slot: number,
   context: AssignContext,
-  rotaRows: RotaRow[]
-): void {
+  rotaRows?: RotaRow[]
+): string {
   const startTime = Date.now();
   debugLogger.functionCall('commitAssign', [nurse.email, demandSlot, slot], { context });
   
@@ -276,7 +277,7 @@ export function commitAssign(
   context.lastShiftByEmail[nurse.email] = {
     date: demandSlot.date,
     shift: demandSlot.shift,
-    endDT
+    endDT: endDT || undefined
   };
   debugLogger.functionReturn('updateContext', context);
   
@@ -291,14 +292,30 @@ export function commitAssign(
     skills_ok: demandSlot.required_skill.length > 0 ? true : 'n/a',
     pref_match: prefMatch,
     hours,
-    comment: demandSlot.notes || ''
+    comment: demandSlot.notes || '',
+    meta: {
+      id: uuidv4(),
+      source: 'manual',
+      createdAt: new Date().toISOString()
+    }
   };
   
-  rotaRows.push(rotaRow);
+  if (rotaRows) {
+    rotaRows.push(rotaRow);
+  }
   debugLogger.functionReturn('createRotaRow', rotaRow);
+  
+  // Push to undo stack
+  pushUndo({
+    type: 'assign',
+    assignmentId: rotaRow.meta!.id,
+    context: context
+  });
   
   debugLogger.performance('commitAssign', startTime, { result: 'success' });
   debugLogger.functionReturn('commitAssign', 'success');
+  
+  return rotaRow.meta!.id;
 }
 
 // Import der Regelprüfungen (vereinfacht für bessere Lesbarkeit)
@@ -482,3 +499,572 @@ function consecutiveIfAdded(workDaysMap: Record<string, boolean>, dateISO: strin
   
   return 1 + left + right;
 }
+
+// Undo/Redo Stack Management
+interface UndoOperation {
+  type: 'assign' | 'remove' | 'swap';
+  timestamp: string;
+  assignmentId?: string;
+  aId?: string;
+  bId?: string;
+  assignment?: RotaRow;
+  assignmentA?: RotaRow;
+  assignmentB?: RotaRow;
+  context: AssignContext;
+}
+
+let undoStack: UndoOperation[] = [];
+let redoStack: UndoOperation[] = [];
+const MAX_UNDO_STACK = 50;
+
+function pushUndo(operation: Omit<UndoOperation, 'timestamp'>): void {
+  const fullOperation: UndoOperation = {
+    ...operation,
+    timestamp: new Date().toISOString()
+  };
+  
+  undoStack.push(fullOperation);
+  redoStack = []; // Clear redo stack when new operation is added
+  
+  // Limit stack size
+  if (undoStack.length > MAX_UNDO_STACK) {
+    undoStack = undoStack.slice(-MAX_UNDO_STACK);
+  }
+  
+  debugLogger.functionCall('pushUndo', [operation.type], { stackSize: undoStack.length });
+}
+
+/**
+ * Entfernt eine Zuweisung aus der Rota
+ */
+export function commitRemove(
+  assignmentId: string,
+  context: AssignContext,
+  rotaRows?: RotaRow[]
+): { success: boolean; message: string } {
+  const startTime = Date.now();
+  debugLogger.functionCall('commitRemove', [assignmentId], { context });
+  
+  // Finde die Zuweisung
+  if (!rotaRows) {
+    const message = 'ASSIGN.REMOVE.FAIL - Keine RotaRows verfügbar';
+    debugLogger.functionReturn('commitRemove', { success: false, message });
+    return { success: false, message };
+  }
+  
+  const assignmentIndex = rotaRows.findIndex(row => row.meta?.id === assignmentId);
+  if (assignmentIndex === -1) {
+    const message = 'ASSIGN.REMOVE.NOT_FOUND';
+    debugLogger.functionReturn('commitRemove', { success: false, message });
+    return { success: false, message };
+  }
+  
+  const assignment = rotaRows[assignmentIndex];
+  
+  // Push to undo stack before removal
+  pushUndo({
+    type: 'remove',
+    assignmentId,
+    assignment: { ...assignment },
+    context: JSON.parse(JSON.stringify(context))
+  });
+  
+  // Rollback Zähler
+  context.assignedHours[assignment.nurse_email] = 
+    (context.assignedHours[assignment.nurse_email] || 0) - assignment.hours;
+  
+  if (context.assignedByDay[assignment.date]) {
+    delete context.assignedByDay[assignment.date][assignment.nurse_email];
+  }
+  
+  if (context.workDays[assignment.nurse_email]) {
+    delete context.workDays[assignment.nurse_email][assignment.date];
+  }
+  
+  if (assignment.shift === 'Nacht') {
+    context.nightCount[assignment.nurse_email] = 
+      Math.max(0, (context.nightCount[assignment.nurse_email] || 0) - 1);
+  }
+  
+  if (assignment.shift === 'Spät') {
+    context.lateCount[assignment.nurse_email] = 
+      Math.max(0, (context.lateCount[assignment.nurse_email] || 0) - 1);
+  }
+  
+  // Recalculate lastShiftByEmail
+  const remainingShifts = rotaRows
+    .filter((_, index) => index !== assignmentIndex)
+    .filter(row => row.nurse_email === assignment.nurse_email)
+    .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+  
+  if (remainingShifts.length > 0) {
+    const lastShift = remainingShifts[0];
+    const endDT = lastShift.shift === 'Nacht' ? 
+      parseDateTime(lastShift.date, '08:00+1') : 
+      parseDateTime(lastShift.date, '22:00');
+    context.lastShiftByEmail[assignment.nurse_email] = {
+      date: lastShift.date,
+      shift: lastShift.shift,
+      endDT: endDT || undefined
+    };
+  } else {
+    delete context.lastShiftByEmail[assignment.nurse_email];
+  }
+  
+  // Remove from rota
+  rotaRows.splice(assignmentIndex, 1);
+  
+  const message = 'ASSIGN.REMOVE.OK';
+  debugLogger.performance('commitRemove', startTime, { result: 'success' });
+  debugLogger.functionReturn('commitRemove', { success: true, message });
+  
+  return { success: true, message };
+}
+
+/**
+ * Führt einen Dry-Run für einen Swap durch
+ */
+export function dryRunSwap(
+  aId: string,
+  bId: string,
+  context: AssignContext,
+  rotaRows?: RotaRow[]
+): { ok: boolean; reasons: RuleFail[] } {
+  const startTime = Date.now();
+  debugLogger.functionCall('dryRunSwap', [aId, bId], { context });
+  
+  const reasons: RuleFail[] = [];
+  
+  // Finde beide Assignments
+  if (!rotaRows) {
+    reasons.push({
+      rule: 'ROTA_ROWS_MISSING',
+      reason: 'Keine RotaRows verfügbar',
+      details: 'RotaRows Parameter fehlt'
+    });
+    return { ok: false, reasons };
+  }
+  
+  const assignmentA = rotaRows.find(row => row.meta?.id === aId);
+  const assignmentB = rotaRows.find(row => row.meta?.id === bId);
+  
+  if (!assignmentA || !assignmentB) {
+    reasons.push({
+      rule: 'HARD_RULES',
+      reason: 'Assignment nicht gefunden',
+      details: `A: ${assignmentA ? 'OK' : 'NICHT GEFUNDEN'}, B: ${assignmentB ? 'OK' : 'NICHT GEFUNDEN'}`
+    });
+    debugLogger.functionReturn('dryRunSwap', { ok: false, reasons });
+    return { ok: false, reasons };
+  }
+  
+  // Erstelle temporäre Demand-Slots für die Regelprüfung
+  const demandA: DemandRow = {
+    date: assignmentA.date,
+    shift: assignmentA.shift,
+    start_time: '06:00', // Default
+    end_time: '14:00',
+    needed: 1,
+    required_skill: [],
+    preferred_skills: [],
+    unit_name: 'Tour',
+    priority: 'normal',
+    break_minutes: 30,
+    notes: ''
+  };
+  
+  const demandB: DemandRow = {
+    date: assignmentB.date,
+    shift: assignmentB.shift,
+    start_time: '06:00', // Default
+    end_time: '14:00',
+    needed: 1,
+    required_skill: [],
+    preferred_skills: [],
+    unit_name: 'Tour',
+    priority: 'normal',
+    break_minutes: 30,
+    notes: ''
+  };
+  
+  // Erstelle temporäre Nurse-Objekte (vereinfacht)
+  const nurseA: Nurse = {
+    email: assignmentA.nurse_email,
+    name: assignmentA.nurse_name,
+    role: 'PFK', // Default, sollte aus DB kommen
+    unit: 'Tour',
+    qualifications: [],
+    desired_weekly_hours: 40,
+    max_weekly_hours: 40,
+    min_rest_hours: 12,
+    max_night_shifts_week: 3,
+    max_consecutive_days: 7,
+    preferred_shift_types: [],
+    preferred_units: [],
+    saturday_off: false,
+    only_fd: false,
+    active: true
+  };
+  
+  const nurseB: Nurse = {
+    email: assignmentB.nurse_email,
+    name: assignmentB.nurse_name,
+    role: 'PFK', // Default, sollte aus DB kommen
+    unit: 'Tour',
+    qualifications: [],
+    desired_weekly_hours: 40,
+    max_weekly_hours: 40,
+    min_rest_hours: 12,
+    max_night_shifts_week: 3,
+    max_consecutive_days: 7,
+    preferred_shift_types: [],
+    preferred_units: [],
+    saturday_off: false,
+    only_fd: false,
+    active: true
+  };
+  
+  // Simuliere Swap: A bekommt B's Slot, B bekommt A's Slot
+  const tempContextA = JSON.parse(JSON.stringify(context));
+  const tempContextB = JSON.parse(JSON.stringify(context));
+  
+  // Entferne beide aus dem Kontext
+  tempContextA.assignedHours[assignmentA.nurse_email] = 
+    (tempContextA.assignedHours[assignmentA.nurse_email] || 0) - assignmentA.hours;
+  tempContextA.assignedHours[assignmentB.nurse_email] = 
+    (tempContextA.assignedHours[assignmentB.nurse_email] || 0) - assignmentB.hours;
+  
+  if (tempContextA.assignedByDay[assignmentA.date]) {
+    delete tempContextA.assignedByDay[assignmentA.date][assignmentA.nurse_email];
+  }
+  if (tempContextA.assignedByDay[assignmentB.date]) {
+    delete tempContextA.assignedByDay[assignmentB.date][assignmentB.nurse_email];
+  }
+  
+  // Prüfe A in B's Slot
+  const dryRunA = dryRunAssign(nurseA, demandB, tempContextA);
+  if (!dryRunA.ok) {
+    reasons.push(...dryRunA.reasons.map(r => ({
+      ...r,
+      rule: `A→B: ${r.rule}`,
+      reason: `A kann nicht in B's Slot: ${r.reason}`
+    })));
+  }
+  
+  // Prüfe B in A's Slot
+  const dryRunB = dryRunAssign(nurseB, demandA, tempContextB);
+  if (!dryRunB.ok) {
+    reasons.push(...dryRunB.reasons.map(r => ({
+      ...r,
+      rule: `B→A: ${r.rule}`,
+      reason: `B kann nicht in A's Slot: ${r.reason}`
+    })));
+  }
+  
+  const result = { ok: reasons.length === 0, reasons };
+  debugLogger.performance('dryRunSwap', startTime, { result });
+  debugLogger.functionReturn('dryRunSwap', result);
+  
+  return result;
+}
+
+/**
+ * Führt einen Swap durch
+ */
+export function commitSwap(
+  aId: string,
+  bId: string,
+  context: AssignContext,
+  rotaRows?: RotaRow[]
+): { success: boolean; message: string } {
+  const startTime = Date.now();
+  debugLogger.functionCall('commitSwap', [aId, bId], { context });
+  
+  // Finde beide Assignments
+  if (!rotaRows) {
+    const message = 'ASSIGN.SWAP.FAIL - Keine RotaRows verfügbar';
+    debugLogger.functionReturn('commitSwap', { success: false, message });
+    return { success: false, message };
+  }
+  
+  const assignmentAIndex = rotaRows.findIndex(row => row.meta?.id === aId);
+  const assignmentBIndex = rotaRows.findIndex(row => row.meta?.id === bId);
+  
+  if (assignmentAIndex === -1 || assignmentBIndex === -1) {
+    const message = 'ASSIGN.SWAP.FAIL - Assignment nicht gefunden';
+    debugLogger.functionReturn('commitSwap', { success: false, message });
+    return { success: false, message };
+  }
+  
+  const assignmentA = rotaRows[assignmentAIndex];
+  const assignmentB = rotaRows[assignmentBIndex];
+  
+  // Push to undo stack before swap
+  pushUndo({
+    type: 'swap',
+    aId,
+    bId,
+    assignmentA: { ...assignmentA },
+    assignmentB: { ...assignmentB },
+    context: JSON.parse(JSON.stringify(context))
+  });
+  
+  // Tausche nurse_email und nurse_name
+  const tempEmail = assignmentA.nurse_email;
+  const tempName = assignmentA.nurse_name;
+  
+  assignmentA.nurse_email = assignmentB.nurse_email;
+  assignmentA.nurse_name = assignmentB.nurse_name;
+  assignmentA.meta = {
+    ...assignmentA.meta,
+    id: assignmentA.meta?.id || uuidv4(),
+    source: 'swap',
+    createdAt: assignmentA.meta?.createdAt || new Date().toISOString(),
+    updatedAt: new Date().toISOString()
+  };
+  
+  assignmentB.nurse_email = tempEmail;
+  assignmentB.nurse_name = tempName;
+  assignmentB.meta = {
+    ...assignmentB.meta,
+    id: assignmentB.meta?.id || uuidv4(),
+    source: 'swap',
+    createdAt: assignmentB.meta?.createdAt || new Date().toISOString(),
+    updatedAt: new Date().toISOString()
+  };
+  
+  // Update context counters
+  // A bekommt B's Stunden
+  context.assignedHours[assignmentA.nurse_email] = 
+    (context.assignedHours[assignmentA.nurse_email] || 0) + assignmentA.hours;
+  context.assignedHours[assignmentB.nurse_email] = 
+    (context.assignedHours[assignmentB.nurse_email] || 0) + assignmentB.hours;
+  
+  // Update assignedByDay
+  if (!context.assignedByDay[assignmentA.date]) {
+    context.assignedByDay[assignmentA.date] = {};
+  }
+  if (!context.assignedByDay[assignmentB.date]) {
+    context.assignedByDay[assignmentB.date] = {};
+  }
+  
+  context.assignedByDay[assignmentA.date][assignmentA.nurse_email] = true;
+  context.assignedByDay[assignmentB.date][assignmentB.nurse_email] = true;
+  
+  // Update workDays
+  if (!context.workDays[assignmentA.nurse_email]) {
+    context.workDays[assignmentA.nurse_email] = {};
+  }
+  if (!context.workDays[assignmentB.nurse_email]) {
+    context.workDays[assignmentB.nurse_email] = {};
+  }
+  
+  context.workDays[assignmentA.nurse_email][assignmentA.date] = true;
+  context.workDays[assignmentB.nurse_email][assignmentB.date] = true;
+  
+  // Update night/late counts
+  if (assignmentA.shift === 'Nacht') {
+    context.nightCount[assignmentA.nurse_email] = (context.nightCount[assignmentA.nurse_email] || 0) + 1;
+  }
+  if (assignmentB.shift === 'Nacht') {
+    context.nightCount[assignmentB.nurse_email] = (context.nightCount[assignmentB.nurse_email] || 0) + 1;
+  }
+  
+  if (assignmentA.shift === 'Spät') {
+    context.lateCount[assignmentA.nurse_email] = (context.lateCount[assignmentA.nurse_email] || 0) + 1;
+  }
+  if (assignmentB.shift === 'Spät') {
+    context.lateCount[assignmentB.nurse_email] = (context.lateCount[assignmentB.nurse_email] || 0) + 1;
+  }
+  
+  // Update lastShiftByEmail
+  const endDTA = assignmentA.shift === 'Nacht' ? 
+    parseDateTime(assignmentA.date, '08:00+1') : 
+    parseDateTime(assignmentA.date, '22:00');
+  const endDTB = assignmentB.shift === 'Nacht' ? 
+    parseDateTime(assignmentB.date, '08:00+1') : 
+    parseDateTime(assignmentB.date, '22:00');
+  
+  context.lastShiftByEmail[assignmentA.nurse_email] = {
+    date: assignmentA.date,
+    shift: assignmentA.shift,
+    endDT: endDTA || undefined
+  };
+  context.lastShiftByEmail[assignmentB.nurse_email] = {
+    date: assignmentB.date,
+    shift: assignmentB.shift,
+    endDT: endDTB || undefined
+  };
+  
+  const message = 'ASSIGN.SWAP.OK';
+  debugLogger.performance('commitSwap', startTime, { result: 'success' });
+  debugLogger.functionReturn('commitSwap', { success: true, message });
+  
+  return { success: true, message };
+}
+
+/**
+ * Erstellt AssignmentMeta für neue Zuweisungen
+ */
+export function createAssignmentMeta(source: 'auto' | 'manual' | 'swap', audit?: string): AssignmentMeta {
+  return {
+    id: uuidv4(),
+    source,
+    createdAt: new Date().toISOString(),
+    audit
+  };
+}
+
+// Undo/Redo functionality
+function undo(): boolean {
+  if (undoStack.length === 0) {
+    debugLogger.functionCall('undo', [], { result: 'stack_empty' });
+    return false;
+  }
+  
+  const operation = undoStack.pop();
+  if (!operation) return false;
+  
+  try {
+    // Execute undo operation
+    switch (operation.type) {
+      case 'assign':
+        // Remove the assignment that was added
+        if (operation.assignmentId) {
+          commitRemove(operation.assignmentId, operation.context);
+        }
+        break;
+      case 'remove':
+        // Re-add the assignment that was removed
+        if (operation.assignment) {
+          // Create a mock nurse and demand from the RotaRow
+          const mockNurse: Nurse = {
+            email: operation.assignment.nurse_email,
+            name: operation.assignment.nurse_name,
+            role: 'PFK',
+            unit: 'Tour',
+            qualifications: [],
+            desired_weekly_hours: 40,
+            max_weekly_hours: 40,
+            min_rest_hours: 12,
+            max_night_shifts_week: 3,
+            max_consecutive_days: 7,
+            preferred_shift_types: [],
+            preferred_units: [],
+            saturday_off: false,
+            only_fd: false,
+            active: true
+          };
+          const mockDemand: DemandRow = {
+            date: operation.assignment.date,
+            shift: operation.assignment.shift,
+            start_time: '06:00',
+            end_time: '14:00',
+            needed: 1,
+            required_skill: [],
+            preferred_skills: [],
+            unit_name: 'Tour',
+            priority: 'normal',
+            break_minutes: 30,
+            notes: operation.assignment.comment
+          };
+          commitAssign(mockNurse, mockDemand, operation.assignment.slot, operation.context);
+        }
+        break;
+      case 'swap':
+        // Swap back the assignments
+        if (operation.aId && operation.bId) {
+          commitSwap(operation.aId, operation.bId, operation.context);
+        }
+        break;
+    }
+    
+    // Move to redo stack
+    redoStack.push(operation);
+    debugLogger.functionCall('undo', [operation.type], { result: 'executed' });
+    return true;
+  } catch (error) {
+    debugLogger.errorAnalysis(new Error(String(error)), { operation: operation.type });
+    return false;
+  }
+}
+
+function redo(): boolean {
+  if (redoStack.length === 0) {
+    debugLogger.functionCall('redo', [], { result: 'stack_empty' });
+    return false;
+  }
+  
+  const operation = redoStack.pop();
+  if (!operation) return false;
+  
+  try {
+    // Execute redo operation
+    switch (operation.type) {
+      case 'assign':
+        // Re-add the assignment
+        if (operation.assignment) {
+          // Create a mock nurse and demand from the RotaRow
+          const mockNurse: Nurse = {
+            email: operation.assignment.nurse_email,
+            name: operation.assignment.nurse_name,
+            role: 'PFK',
+            unit: 'Tour',
+            qualifications: [],
+            desired_weekly_hours: 40,
+            max_weekly_hours: 40,
+            min_rest_hours: 12,
+            max_night_shifts_week: 3,
+            max_consecutive_days: 7,
+            preferred_shift_types: [],
+            preferred_units: [],
+            saturday_off: false,
+            only_fd: false,
+            active: true
+          };
+          const mockDemand: DemandRow = {
+            date: operation.assignment.date,
+            shift: operation.assignment.shift,
+            start_time: '06:00',
+            end_time: '14:00',
+            needed: 1,
+            required_skill: [],
+            preferred_skills: [],
+            unit_name: 'Tour',
+            priority: 'normal',
+            break_minutes: 30,
+            notes: operation.assignment.comment
+          };
+          commitAssign(mockNurse, mockDemand, operation.assignment.slot, operation.context);
+        }
+        break;
+      case 'remove':
+        // Remove the assignment again
+        if (operation.assignmentId) {
+          commitRemove(operation.assignmentId, operation.context);
+        }
+        break;
+      case 'swap':
+        // Swap the assignments again
+        if (operation.aId && operation.bId) {
+          commitSwap(operation.aId, operation.bId, operation.context);
+        }
+        break;
+    }
+    
+    // Move back to undo stack
+    undoStack.push(operation);
+    debugLogger.functionCall('redo', [operation.type], { result: 'executed' });
+    return true;
+  } catch (error) {
+    debugLogger.errorAnalysis(new Error(String(error)), { operation: operation.type });
+    return false;
+  }
+}
+
+// Export all functions
+export {
+  pushUndo,
+  undo,
+  redo
+};

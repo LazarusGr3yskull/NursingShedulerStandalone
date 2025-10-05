@@ -14,3 +14,7 @@ echo.
 echo Starting Electron...
 call npx electron .
 pause
+
+
+
+

@@ -213,3 +213,4 @@ Bei Problemen oder Fragen:
 2. Führe `npm run doctor` aus
 3. Prüfe die generierten Logs
 4. Kontaktiere das Entwicklungsteam
+

@@ -60,3 +60,5 @@ Write-Host "   → npm run dev sollte jetzt funktionieren" -ForegroundColor Cyan
 Write-Host "   → npm run doctor für weitere Diagnose" -ForegroundColor Cyan
 
 
+
+

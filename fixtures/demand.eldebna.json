@@ -1,0 +1,5087 @@
+[
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-09-30",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-01",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-02",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-03",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-04",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-04",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-04",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-04",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-04",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-05",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-05",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-05",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-05",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-05",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-06",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-07",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-08",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-09",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-10",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-11",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-11",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-11",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-11",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-11",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-12",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-12",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-12",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-12",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-12",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-13",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-14",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-15",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-16",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-17",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-18",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-18",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-18",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-18",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-18",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-19",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-19",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-19",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-19",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-19",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-20",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-21",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-22",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-23",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-24",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-25",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-25",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-25",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-25",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-25",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-26",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-26",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-26",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-26",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-26",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-27",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-28",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-29",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PFK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Spät",
+    "start_time": "14:00",
+    "end_time": "22:00",
+    "needed": 1,
+    "required_skill": [
+      "PHK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Tour",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "06:00",
+    "end_time": "14:00",
+    "needed": 1,
+    "required_skill": [
+      "HW"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Haushalt",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "PDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "stPDL"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  },
+  {
+    "date": "2025-10-30",
+    "shift": "Früh",
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "needed": 1,
+    "required_skill": [
+      "BrüK"
+    ],
+    "preferred_skills": [],
+    "unit_name": "Office",
+    "priority": "normal",
+    "break_minutes": 30,
+    "notes": ""
+  }
+]

@@ -155,3 +155,5 @@ console.log('   3. npm run doctor (erneut prüfen)');
 process.exit(structureOK && port5173Free ? 0 : 1);
 
 
+
+

@@ -2,6 +2,69 @@ import React, { useState } from 'react';
 import { Nurse } from '../engine/types';
 import { ROLES, UNITS, CERTIFICATES } from '../engine/constants';
 
+const AVAILABLE_QUALIFICATIONS = [
+  'BLS',
+  'ACLS',
+  'PALS',
+  'Notfall',
+  'Intensiv',
+  'OP',
+  'Anästhesie',
+  'Kardiologie',
+  'Neurologie',
+  'Onkologie',
+  'Pädiatrie',
+  'Geriatrie',
+  'Psychiatrie',
+  'Management',
+  'Leitung',
+  'BWL',
+  'Büro',
+  'SAP',
+  'Reinigung',
+  'Wäsche',
+  'Küche',
+  'Transport',
+  'Sicherheit',
+  'Hygiene',
+  'Qualitätsmanagement',
+  'Fortbildung',
+  'Mentoring',
+  'Schulung',
+  'Dokumentation',
+  'Medikation',
+  'Wundversorgung',
+  'Katheter',
+  'Infusion',
+  'Injektion',
+  'Blutentnahme',
+  'EKG',
+  'Monitoring',
+  'Beatmung',
+  'Dialyse',
+  'Chemotherapie',
+  'Strahlentherapie',
+  'Physiotherapie',
+  'Ergotherapie',
+  'Logopädie',
+  'Sozialdienst',
+  'Seelsorge',
+  'Palliativ',
+  'Hospiz',
+  'Ambulant',
+  'Stationär',
+  'Tagesklinik',
+  'Notaufnahme',
+  'OP-Saal',
+  'Intensivstation',
+  'Kardiologie',
+  'Neurologie',
+  'Onkologie',
+  'Pädiatrie',
+  'Geriatrie',
+  'Psychiatrie'
+];
+
 interface NursesPageProps {
   nurses: Nurse[];
   setNurses: (nurses: Nurse[]) => void;
@@ -372,15 +435,56 @@ function NurseForm({
 
           <div>
             <label style={{ display: 'block', marginBottom: '4px', fontWeight: '500' }}>
-              Qualifikationen (kommagetrennt)
+              Qualifikationen
             </label>
-            <input
-              type="text"
-              value={formData.qualifications.join(', ')}
-              onChange={(e) => setFormData({ 
-                ...formData, 
-                qualifications: e.target.value.split(',').map(s => s.trim()).filter(Boolean)
-              })}
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '8px' }}>
+              {formData.qualifications.map((qual, index) => (
+                <span
+                  key={index}
+                  style={{
+                    background: '#6a0dad',
+                    color: '#fff',
+                    padding: '4px 8px',
+                    borderRadius: '12px',
+                    fontSize: '12px',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '4px'
+                  }}
+                >
+                  {qual}
+                  <button
+                    type="button"
+                    onClick={() => setFormData({
+                      ...formData,
+                      qualifications: formData.qualifications.filter((_, i) => i !== index)
+                    })}
+                    style={{
+                      background: 'none',
+                      border: 'none',
+                      color: '#fff',
+                      cursor: 'pointer',
+                      fontSize: '14px',
+                      padding: '0',
+                      marginLeft: '4px'
+                    }}
+                  >
+                    ×
+                  </button>
+                </span>
+              ))}
+            </div>
+            <select
+              value=""
+              onChange={(e) => {
+                if (e.target.value && !formData.qualifications.includes(e.target.value)) {
+                  setFormData({
+                    ...formData,
+                    qualifications: [...formData.qualifications, e.target.value]
+                  });
+                }
+                e.target.value = '';
+              }}
               style={{
                 width: '100%',
                 padding: '8px 12px',
@@ -388,7 +492,12 @@ function NurseForm({
                 borderRadius: '6px',
                 fontSize: '14px'
               }}
-            />
+            >
+              <option value="">Qualifikation hinzufügen...</option>
+              {AVAILABLE_QUALIFICATIONS.filter(q => !formData.qualifications.includes(q)).map(qual => (
+                <option key={qual} value={qual}>{qual}</option>
+              ))}
+            </select>
           </div>
 
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
@@ -704,6 +813,8 @@ function generateDemoNurses(): Nurse[] {
     }
   ];
 }
+
+
 
 
 

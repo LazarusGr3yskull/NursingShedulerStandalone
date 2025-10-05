@@ -105,3 +105,7 @@ export function useBgDiagnostics() {
     errors: errors.slice(-3) // Last 3 errors
   };
 }
+
+
+
+

@@ -175,3 +175,8 @@ if (allGood) {
 } else {
   console.log('\n❌ Kann App nicht starten - Probleme müssen erst behoben werden!');
 }
+
+
+
+
+
